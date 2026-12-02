@@ -8,7 +8,6 @@ banner-max-width: 730
 banner-repeat: true
 ---
 - Jardines de la luna
-- Las niñas bien - Guadalupe Loaeza
 - Perras de reserva - Dahlia de la cerda.
 - Hadji Murat - Leo Tolstoy
 - Native Son - Richard Wright
@@ -23,7 +22,7 @@ banner-repeat: true
 - Sold - Patricia McCormick
 - El conde de montecristo
 - Continuar la rueda del tiempo.
-- El león, la bruja y el armario (Narnia)
+- El sobrino del mago (Narnia)
 - El problema de los 3 cuerpos (3re libro).
 - Jane Eyre - Charlotte Bronte
 - Fahrenheit 451.
@@ -37,3 +36,16 @@ banner-repeat: true
 - La carretera - Cormac McCarthy.
 - La uvas de la ira - John Steinback.
 - De ratones y hombres - John Steinback.
+- Rebelión en la granja.
+- El Caballero de la Armadura Oxidada - Robert Fisher.
+- Mandíbula - Monica Ojeda.
+- Las Indignas - Agustina Bazterrica.
+- El invencible verano de Liliana - Cristina Rivera Garza.
+- Una Habitacion Propia - Virginia Wolf
+- Human Scars on Planet Skin.
+- Como agua para chocolate.
+- Temporada de Huracanes.
+- La piel hembra - Elaine Vilar Madruga.
+- El limonero real - Juan José Saer
+- Canon de Alcoba - Tutuna Mercado
+- Hijos de sangre y hueso - Tomi Adeyemi

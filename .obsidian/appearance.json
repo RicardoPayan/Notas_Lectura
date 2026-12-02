@@ -1,4 +1,5 @@
 {
   "cssTheme": "Blue Topaz",
-  "accentColor": "#3d89b3"
+  "accentColor": "#3d89b3",
+  "showRibbon": true
 }
